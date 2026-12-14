@@ -6,8 +6,8 @@
             "type": "stlinkgdbtarget",
             "request": "launch",
             "cwd": "${workspaceFolder}",
-            "deviceName": "STM32F417ZGT6",
-            "deviceCore": "Cortex-M4",
+            "deviceName": "STM32H753ZIT6",
+            "deviceCore": "Cortex-M7",
             "interface": "swd",
             "runEntry": "main",
             "imagesAndSymbols": [
@@ -30,8 +30,8 @@
             "type": "stlinkgdbtarget",
             "request": "launch",
             "cwd": "${workspaceFolder}",
-            "deviceName": "STM32F417ZGT6",
-            "deviceCore": "Cortex-M4",
+            "deviceName": "STM32H753ZIT6",
+            "deviceCore": "Cortex-M7",
             "interface": "swd",
             "runEntry": "main",
             "imagesAndSymbols": [
