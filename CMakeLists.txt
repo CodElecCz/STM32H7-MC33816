@@ -202,7 +202,10 @@ set(ALL_SRCS
 # Executable target
 # ─────────────────────────────────────────────────────────────────────────────
 add_executable(${PROJECT_NAME} ${ALL_SRCS})
-set_target_properties(${PROJECT_NAME} PROPERTIES SUFFIX ".elf")
+set_target_properties(${PROJECT_NAME} PROPERTIES 
+    SUFFIX ".elf"
+    LINK_DEPENDS "${LINKER_SCRIPT}"
+)
 
 # ─────────────────────────────────────────────────────────────────────────────
 # Include paths
