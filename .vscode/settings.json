@@ -1,0 +1,33 @@
+{
+    "cmake.cmakePath": "cube-cmake",
+    "cmake.useCMakePresets": "always",
+    "cmake.useVsDeveloperEnvironment": "never",
+    "cmake.configureOnOpen": false,
+    "cmake.preferredGenerators": [
+        "Ninja"
+    ],
+    "cmake.options.statusBarVisibility": "visible",
+    "cmake.options.advanced": {
+        "ctest": { "statusBarVisibility": "hidden" },
+        "cpack": { "statusBarVisibility": "hidden" },
+        "workflow": { "statusBarVisibility": "hidden" },
+        "testPreset": { "statusBarVisibility": "hidden" },
+        "packagePreset": { "statusBarVisibility": "hidden" },
+        "workflowPreset": { "statusBarVisibility": "hidden" }
+    },
+    "stm32cube-ide-clangd.inactiveRegions.useBackgroundHighlight": true,
+    "stm32cube-ide-clangd.inactiveRegions.opacity": 0.45,
+    "workbench.colorCustomizations": {
+        "stm32cube-ide-clangd.inactiveRegions.background": "#d0d0d0a0"
+    },
+    "stm32cube-ide-clangd.path": "cube",
+    "stm32cube-ide-clangd.arguments": [
+        "starm-clangd",
+        "--query-driver=${env:CUBE_BUNDLE_PATH}/gnu-tools-for-stm32/*/bin/arm-none-eabi-gcc*",
+        "--query-driver=${env:CUBE_BUNDLE_PATH}/gnu-tools-for-stm32/*/bin/arm-none-eabi-g++*",
+        "--compile-commands-dir=${command:cmake.buildDirectory}"
+    ],
+    "cmake.configureArgs": [
+        "-DCMAKE_COMMAND=cube-cmake"
+    ]
+}

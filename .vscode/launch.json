@@ -1,0 +1,53 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "STM32H7-MC33816: Debug (ST-LINK)",
+            "type": "stlinkgdbtarget",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "deviceName": "STM32F417ZGT6",
+            "deviceCore": "Cortex-M4",
+            "interface": "swd",
+            "runEntry": "main",
+            "imagesAndSymbols": [
+                {
+                    "imageFileName": "${workspaceFolder}/Debug/STM32H7-MC33816.elf",
+                    "performDownload": true,
+                    "loadSymbols": true
+                }
+            ],
+            "serverRtos": {
+                "enabled": true,
+                "port": "60000",
+                "driver": "freertos",
+                "driverPort": "ARM_CM4F"
+            },
+            "preLaunchTask": "STM32: Build Debug"
+        },
+        {
+            "name": "STM32H7-MC33816: Release (ST-LINK)",
+            "type": "stlinkgdbtarget",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "deviceName": "STM32F417ZGT6",
+            "deviceCore": "Cortex-M4",
+            "interface": "swd",
+            "runEntry": "main",
+            "imagesAndSymbols": [
+                {
+                    "imageFileName": "${workspaceFolder}/Release/STM32H7-MC33816.elf",
+                    "performDownload": true,
+                    "loadSymbols": true
+                }
+            ],
+            "serverRtos": {
+                "enabled": true,
+                "port": "60000",
+                "driver": "freertos",
+                "driverPort": "ARM_CM4F"
+            },
+            "preLaunchTask": "STM32: Build Release"
+        }
+    ]
+}

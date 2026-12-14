@@ -1,27 +1,31 @@
 {
-    "version": 3,
+    "version": 6,
+    "cmakeMinimumRequired": {
+        "major": 3,
+        "minor": 22,
+        "patch": 0
+    },
     "configurePresets": [
         {
-            "name": "default",
-            "hidden": true,
-            "generator": "Ninja",
-            "binaryDir": "${sourceDir}/${presetName}",
-		    "toolchainFile": "${sourceDir}/cubeide-gcc.cmake",
-            "cacheVariables": {
-            }
-        },
-        {
             "name": "Debug",
-            "inherits": "default",
+            "displayName": "STM32H7-MC33816 Debug",
+            "description": "Debug build directly in Debug/",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/Debug",
             "cacheVariables": {
-                "CMAKE_BUILD_TYPE": "Debug"
+                "CMAKE_BUILD_TYPE": "Debug",
+                "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/cubeide-gcc.cmake"
             }
         },
         {
             "name": "Release",
-            "inherits": "default",
+            "displayName": "STM32H7-MC33816 Release",
+            "description": "Release build directly in Release/",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/Release",
             "cacheVariables": {
-                "CMAKE_BUILD_TYPE": "Release"
+                "CMAKE_BUILD_TYPE": "Release",
+                "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/cubeide-gcc.cmake"
             }
         }
     ],
